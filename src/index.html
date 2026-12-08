@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Ariel Floriano, estudante de Engenharia de Controle e Automação na UNIFEI e trainee da byron.solutions.">
+    <link rel="stylesheet" href="./output.css">
+    <title>Portfólio | Ariel Floriano</title>
+</head>
+<body class="font-main bg-white">
+
+    <header class="flex flex-row flex-wrap justify-between items-center px-8 lg:px-30 py-9 bg-black text-white">
+        <a href="#inicio" class="flex flex-row items-center gap-4">
+            <div class="size-12">
+                <img src="./img/icon_logo.png" alt="Logo do site">
+            </div>
+            <h1 class="text-4xl">Portfólio</h1>
+        </a>
+
+        <nav class="hidden lg:flex lg:flex-row items-center gap-8">
+            <a class="text-2xl hover:text-main transition duration-200" href="#inicio">Início</a>
+            <a class="text-2xl hover:text-main transition duration-200" href="#projetos">Projetos</a>
+            <a class="text-2xl font-semibold text-white bg-main px-4 py-2 rounded-2xl hover:bg-teal-600 transition duration-200" href="https://www.linkedin.com/in/arielfloriano/" target="_blank" rel="noopener noreferrer">Fale comigo</a>
+        </nav>
+
+        <button id="botao-menu" type="button" class="size-8 lg:hidden cursor-pointer" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile">
+            <img src="./img/icon_hamburguer.png" alt="">
+        </button>
+
+        <nav id="menu-mobile" class="hidden basis-full flex-col items-center gap-6 pt-8 lg:hidden">
+            <a class="text-2xl hover:text-main transition duration-200" href="#inicio">Início</a>
+            <a class="text-2xl hover:text-main transition duration-200" href="#projetos">Projetos</a>
+            <a class="text-2xl font-semibold text-white bg-main px-4 py-2 rounded-2xl hover:bg-teal-600 transition duration-200" href="https://www.linkedin.com/in/arielfloriano/" target="_blank" rel="noopener noreferrer">Fale comigo</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="flex flex-col lg:flex-row-reverse min-h-screen items-center gap-12 text-black px-6 lg:px-30 py-16 bg-white">
+
+        <div class="lg:w-1/2 flex justify-center">
+            <img class="w-full max-w-[400px] lg:max-w-[560px] aspect-square object-cover rounded-full border-8 border-main" src="./img/perfil.png" alt="Foto de perfil do Ariel, trainee da byron.solutions">
+        </div>
+
+        <div class="lg:w-1/2 lg:max-w-[560px] flex flex-col gap-12">
+
+            <div class="text-center lg:text-start flex flex-col items-center lg:items-start gap-8">
+                <div class="flex flex-col gap-8">
+                    <h2 class="text-5xl">Conheça o <span class="text-secondary">Ariel</span></h2>
+                    <div class="flex flex-col gap-4">
+                        <h3 class="text-2xl">Trainee da <span class="text-secondary">byron.solutions</span>!</h3>
+                        <p class="text-base">Prazer, me chamo Ariel! Curso Engenharia de Controle e Automação na Universidade Federal de Itajubá (UNIFEI), sou Diretor de Eletrônica da Krakens e estou na capacitação da byron.solutions.</p>
+                    </div>
+                </div>
+                <a href="#projetos" class="text-2xl font-semibold text-white bg-main px-4 py-2 rounded-2xl hover:bg-teal-600 transition duration-200">SAIBA MAIS</a>
+            </div>
+
+            <div class="flex flex-row justify-between items-center lg:justify-start gap-8">
+                <p class="text-2xl whitespace-nowrap">Me contate!</p>
+                <div class="flex flex-row gap-6">
+                    <a class="size-12 hover:scale-110 transition duration-200" href="https://www.instagram.com/arielfloriano/" target="_blank" rel="noopener noreferrer">
+                        <img src="./img/icon_instagram.png" alt="Instagram do Ariel">
+                    </a>
+                    <a class="size-12 hover:scale-110 transition duration-200" href="https://www.linkedin.com/in/arielfloriano/" target="_blank" rel="noopener noreferrer">
+                        <img src="./img/icon_linkedin.png" alt="LinkedIn do Ariel">
+                    </a>
+                    <a class="size-12 hover:scale-110 transition duration-200" href="https://github.com/arielfloriano" target="_blank" rel="noopener noreferrer">
+                        <img src="./img/icon_github.png" alt="GitHub do Ariel">
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="projetos" class="bg-secondary px-6 py-16 text-black flex flex-col gap-8 lg:gap-16 items-center">
+        <h2 class="text-white font-extrabold text-2xl">ÚLTIMOS PROJETOS</h2>
+        <div class="grid grid-flow-row grid-cols-1 md:grid-cols-2 gap-12">
+
+            <div class="flex flex-col bg-white max-w-[380px] rounded-lg p-3 gap-4 drop-shadow-lg">
+                <div class="rounded-lg overflow-hidden">
+                    <img class="w-full aspect-video object-cover" src="./img/card_barco.png" alt="Ilustração de um barco autônomo na água">
+                </div>
+                <div>
+                    <h3 class="text-lg">Barco Autônomo DUNA</h3>
+                    <p class="text-base text-gray">Barco autônomo da Krakens para a competição DUNA.</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col bg-white max-w-[380px] rounded-lg p-3 gap-4 drop-shadow-lg">
+                <div class="rounded-lg overflow-hidden">
+                    <img class="w-full aspect-video object-cover" src="./img/card_submarino.png" alt="Ilustração de um submarino autônomo">
+                </div>
+                <div>
+                    <h3 class="text-lg">Submarino RoboSub</h3>
+                    <p class="text-base text-gray">Submarino autônomo da Krakens para a RoboSub.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="sobre" class="bg-black text-white flex flex-col lg:items-center p-8 gap-16 lg:gap-8">
+        <div class="flex flex-col lg:flex-row items-center justify-between gap-16">
+            <div class="flex flex-col items-center gap-3 text-center lg:w-1/3">
+                <div class="size-16">
+                    <img src="./img/icon_logo.png" alt="Logo do site">
+                </div>
+                <p class="text-xl">Design por Ariel Floriano • Trainee 2026</p>
+            </div>
+
+            <div class="flex flex-col text-center gap-2 lg:w-1/3">
+                <h3 class="text-2xl">SOBRE MIM</h3>
+                <p class="text-base">Estudo Engenharia de Controle e Automação na UNIFEI e cuido da eletrônica da Krakens, equipe de robótica da universidade.</p>
+            </div>
+        </div>
+
+        <div class="flex flex-col lg:flex-row lg:justify-center lg:gap-2 items-center">
+            <p class="text-2xl">Desenvolvido por</p>
+            <div class="max-w-[260px]">
+                <img src="./img/logo_byron.png" alt="Logo da byron.solutions">
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const botaoMenu = document.getElementById("botao-menu");
+        const menuMobile = document.getElementById("menu-mobile");
+
+        function alternarMenu(abrir) {
+            menuMobile.classList.toggle("hidden", !abrir);
+            menuMobile.classList.toggle("flex", abrir);
+            botaoMenu.setAttribute("aria-expanded", abrir);
+        }
+
+        botaoMenu.addEventListener("click", () => alternarMenu(menuMobile.classList.contains("hidden")));
+        menuMobile.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => alternarMenu(false)));
+    </script>
+</body>
+</html>
